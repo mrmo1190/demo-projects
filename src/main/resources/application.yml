@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: everything-indexer
+
+  async:
+    core-pool-size: 16
+    max-pool-size: 64
+    queue-capacity: 10000
+
+index:
+  root-paths:
+    - "C:/"
+    - "D:/"
+  max-depth: 50
+
+async:
+  core-pool-size: 16
+  max-pool-size: 64
+  queue-capacity: 10000
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
